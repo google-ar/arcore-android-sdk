@@ -45,7 +45,7 @@
 
     <activity
         android:name="com.google.ar.core.examples.kotlin.ml.MainActivity"
-        android:screenOrientation="fullSensor"
+        android:screenOrientation="user"
         android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
         android:exported="true"
         android:theme="@style/Theme.Design.Light.NoActionBar">
